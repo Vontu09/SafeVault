@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SafeVault.Tests/SafeVault.Tests.csproj" Id="e3f3a972-aea1-47c2-a2b8-0858d9692356" />
+  <Project Path="SafeVault/SafeVault.csproj" />
+</Solution>

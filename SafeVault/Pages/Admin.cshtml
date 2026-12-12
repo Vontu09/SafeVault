@@ -1,0 +1,9 @@
+﻿@page
+@model SafeVault.Pages.AdminModel
+@attribute [Microsoft.AspNetCore.Authorization.Authorize(Roles = "Admin")]
+
+<h2>Admin Dashboard</h2>
+
+<p>Welcome to the Admin Dashboard.</p>
+
+<p>Only users with the Admin role can access this page.</p>

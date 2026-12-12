@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Test results
+TestResults/
+
+# User-specific files
+*.userosscache
+*.sln.docstates
+
+# Local secrets
+appsettings.Development.json

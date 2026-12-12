@@ -1,0 +1,20 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# Test results
+TestResults/
+*.trx
+
+# User-specific settings
+*.csproj.user
+
+# Local secrets and environment settings
+appsettings.Local.json
+appsettings.*.Local.json

@@ -1,0 +1,17 @@
+﻿@page
+@model SafeVault.Pages.WelcomeModel
+
+<h2>Welcome to SafeVault!</h2>
+
+<p>You are successfully logged in.</p>
+
+<p>Username: @User.Identity?.Name</p>
+
+@if (User.IsInRole("Admin"))
+{
+    <p><a asp-page="/Admin">Go to Admin Dashboard</a></p>
+}
+
+<form method="post" asp-page="/Logout">
+    <button type="submit">Logout</button>
+</form>
